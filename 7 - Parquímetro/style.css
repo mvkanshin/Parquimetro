@@ -1,0 +1,73 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+body {
+        font-family: 'Roboto', sans-serif, arial;
+        line-height: 1.6;
+        color: #10001f;
+        background-color: #f9f9f9;
+    }
+
+header h1 {
+    text-align: center;
+    background-color: rgb(135, 197, 255);
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 10px;
+    margin-left: 500px;
+    margin-right: 500px;
+}
+
+header p {
+    text-align: center;
+    background-color: rgb(90, 171, 247);
+    border-radius: 5px;
+    box-shadow: 1px 1px 10px;
+    margin-left: 700px;
+    margin-right: 700px;
+    padding: 5px;
+}
+
+#valorUsuario {
+    margin-left: 600px;
+    margin-right: 600px;
+    text-align: center;
+    box-shadow: 1px 1px 10px;
+    border-radius: 5px;
+    background-color: #f1f1f1;
+    margin-top: 20px;
+    padding-bottom: 20px;
+}
+
+#valorCalculado {
+    margin-left: 600px;
+    margin-right: 600px;
+    text-align: center;
+    box-shadow: 1px 1px 10px;
+    border-radius: 5px;
+    background-color: #f1f1f1;
+    margin-top: 20px;
+    padding-bottom: 20px;
+}
+
+#tabela {
+    margin-left: 600px;
+    margin-right: 600px;
+    text-align: center;
+    box-shadow: 1px 1px 10px;
+    border-radius: 5px;
+    background-color: #f1f1f1;
+    margin-top: 20px;
+    padding-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+}
+
+
+
